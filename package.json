@@ -19,7 +19,7 @@
     "check": "npm run lint && npm run typecheck && npm test && npm run build"
   },
   "devDependencies": {
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   },
   "overrides": {
     "minimatch": "^10.2.6"
